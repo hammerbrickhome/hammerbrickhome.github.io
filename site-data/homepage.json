@@ -162,7 +162,17 @@
   "ownerRibbonEnabled": true,
   "ownerRibbonMotion": true,
   "ownerRibbonSeconds": 36,
-  "ownerRibbonMessages": [],
+  "ownerRibbonMessages": [
+    {
+      "text": "Free in-person estimates • No obligation"
+    },
+    {
+      "text": "Small repairs to full renovations"
+    },
+    {
+      "text": "Serving NYC & New Jersey"
+    }
+  ],
   "ownerVideoLabel": "Meet Noman — Watch the Introduction",
   "luxuryContactEnabled": true,
   "behindFinishEnabled": false,
