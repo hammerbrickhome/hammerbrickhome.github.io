@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T00:58:58.317279+00:00",
+  "generatedAt": "2026-12-15T09:10:12.798989+00:00",
   "status": "ACTION NEEDED",
-  "summary": "1 broken item(s), 0 warning(s), 1 live project(s), and 70 project photo(s).",
+  "summary": "1 broken item(s), 0 warning(s), 3 live project(s), and 70 project photo(s).",
   "counts": {
     "activePages": 24,
     "activeAreas": 6,
-    "liveProjects": 1,
+    "liveProjects": 3,
     "draftProjects": 0,
     "liveReviews": 14,
     "liveFaqs": 31,
